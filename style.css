@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1a1a1a, #252525);
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+/* Light Mode */
+body:not(.dark) {
+  background: linear-gradient(135deg, #e8e8e8, #ffffff);
+  color: #000;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.controls {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 15px;
+  padding: 15px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 14px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+}
+
+input, select {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.2);
+  color: inherit;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  backdrop-filter: blur(8px);
+  transition: 0.2s;
+}
+
+.primary { background: #007bff; }
+.success { background: #28a745; }
+.danger { background: #dc3545; }
+.warn { background: #ff9800; }
+
+.btn:hover {
+  transform: scale(1.04);
+}
+
+.disabl✱ed, .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.stats, .space {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+/* Bars Container */
+.bars-container {
+  margin-top: 20px;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  align-items: flex-end;
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.bar {
+  background: #00eaff;
+  border-radius: 6px 6px 0 0;
+  transition: height 0.15s linear;
+  position: relative;
+}
+
+.bar .label {
+  position: absolute;
+  top: -22px;
+  width: 100%;
+  text-align: center;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+/* Highlights */
+.compare {
+  background: #ffea00 !important;
+  box-shadow: 0 0 12px #ffea00;
+}
+
+.swap {
+  background: #ff0055 !important;
+  box-shadow: 0 0 14px #ff0055;
+}
+
+.sorted {
+  background: #00ff66 !important;
+  box-shadow: 0 0 12px #00ff66;
+}
+
+/* Dark Mode Overrides */
+body.dark .bar {
+  background: #0097ff;
+}

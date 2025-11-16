@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sorting Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sorting Visualizer</h1>
+    <button id="theme-toggle" class="btn">🌗 Theme</button>
+  </header>
+
+  <div class="controls">
+
+    <div class="control-group">
+      <label>Size</label>
+      <input type="number" id="size" placeholder="30">
+    </div>
+
+    <div class="control-group">
+      <label>Custom Elements (, separated)</label>
+      <input type="text" id="elements" placeholder="10,5,3,7...">
+    </div>
+
+    <div class="control-group">
+      <label>Algorithm</label>
+      <select id="algo">
+        <option value="bubble">Bubble Sort</option>
+        <option value="selection">Selection Sort</option>
+        <option value="insertion">Insertion Sort</option>
+        <option value="merge">Merge Sort</option>
+        <option value="quick">Quick Sort</option>
+        <option value="heap">Heap Sort</option>
+      </select>
+    </div>
+
+    <div class="control-group">
+      <label>Speed</label>
+      <select id="speed">
+        <option value="20">Fast</option>
+        <option value="80">Medium</option>
+        <option value="120" selected>Slow</option>
+      </select>
+    </div>
+
+    <button id="generate" class="btn primary">Generate</button>
+    <button id="sort" class="btn success">Sort</button>
+    <button id="reset" class="btn danger">Reset</button>
+
+    <button id="pause" class="btn warn">Pause</button>
+    <button id="resume" class="btn warn">Resume</button>
+    <button id="stop" class="btn danger">Stop</button>
+
+  </div>
+
+  <div class="stats">
+    <span>Comparisons: <b id="cmp">0</b></span>
+    <span>Swaps: <b id="swp">0</b></span>
+    <span>Time: <b id="time">0 ms</b></span>
+  </div>
+
+  <div id="space" class="space"></div>
+
+  <div id="bars-container" class="bars-container"></div>
+
+  <!-- sounds -->
+  <audio id="cmp-sound" src="compare.wav"></audio>
+  <audio id="swp-sound" src="swap.wav"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
